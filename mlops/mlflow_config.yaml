@@ -1,0 +1,7 @@
+tracking_uri: ./mlruns
+experiment_name: future-wars-contingency-research
+artifact_location: ./mlruns/artifacts
+default_tags:
+  project: future-wars-contingency-research
+  scope: research-only
+  owner: kakamana
